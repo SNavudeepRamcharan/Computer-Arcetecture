@@ -1,0 +1,14 @@
+Python 3.12.16 | x86_64 | Linux
+READINGS/s | HOT% | ALERTS | A Mbps | B Mbps | B+ Mbps
+      1000 |    5 |     50 | 0.51200 | 0.03072 |  0.01024
+  Median ms / A, B, B+ (incl. validation): 0.0249, 0.0250, 0.1727
+     20000 |   50 |  10000 | 10.24000 | 5.12512 |  0.10752
+  Median ms / A, B, B+ (incl. validation): 0.7975, 0.7509, 5.3958
+     20000 |  100 |  20000 | 10.24000 | 10.24512 |  0.10752
+  Median ms / A, B, B+ (incl. validation): 0.5911, 0.5354, 7.0316
+Index: 20000 keys, 100 successful searches
+Median: sort=4.1616 ms, scan100=12.6199 ms, binary100=0.0723 ms
+Estimated break-even queries/day: 33.17
+   10 queries/day: scan=1.2620 ms, index+sort=4.1688 ms
+10000 queries/day: scan=1261.9876 ms, index+sort=11.3895 ms
+PASS: identical lookup results

@@ -1,0 +1,8 @@
+PASS: threshold, bitmap, 5/50/100% workloads
+PASS: deduplication, explicit overflow; pending = 3
+PASS: restart persistence and failed ACK retention
+PASS: 128-byte replay, urgent first: alert-1, alert-2
+PASS: remaining summary sent; pending = 0
+ 1000 /   5%: alerts=   50, A=64,000 B=3,840 B+=1,280 bytes/s
+20000 /  50%: alerts=10000, A=1,280,000 B=640,640 B+=13,440 bytes/s
+20000 / 100%: alerts=20000, A=1,280,000 B=1,280,640 B+=13,440 bytes/s
